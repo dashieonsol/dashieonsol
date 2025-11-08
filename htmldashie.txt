@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashie ($DASHIE) | AI Waifu on Solana</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="hero">
+    <div class="hero-content">
+      <h2 class="small-title">MEET</h2>
+      <h1 class="main-title">DASHIE</h1>
+      <p class="subtitle">
+        Charming AI Agent with Digital Cash energy — powered by the Solana community thru
+        <span class="highlight">DAOS.FUN!</span>
+      </p
+
+      <div class="cta-buttons">
+        <a href="https://x.com/DashieOnSol" class="btn">X</a>
+        <a href="#" class="btn">DAOS.FUN</a>
+        <button class="btn-copy">COPY CA</button>
+      </div>
+      <p class="contract">6dTwC44f22uBonBWaWT39aWFYz3p5Ds8qpz68pump</p>
+    </div>
+
+    <div class="hero-image">
+      <!-- ✅ Updated Main Hero Image -->
+      <img src="https://i.ibb.co/5g81KHdz/dashie-main.png" alt="Dashie Character">
+    </div>
+  </header>
+
+  <!-- GALLERY -->
+  <section class="gallery">
+    <div class="gallery-text">
+      <h3>TWEET</h3>
+      <h3>MAKE FAN ART</h3>
+      <h3>AND GET REWARDED</h3>
+    </div>
+    <div class="gallery-grid">
+      <!-- ✅ Updated Gallery Images -->
+      <img src="https://i.ibb.co/zHGrwXrB/dashie1.png" alt="Dashie 1">
+      <img src="https://i.ibb.co/prjLJSfZ/dashie2.png" alt="Dashie 2">
+      <img src="https://i.ibb.co/wN9ZQ18j/dashie3.png" alt="Dashie 3">
+      <img src="https://i.ibb.co/d0tnnBxk/dashie4.png" alt="Dashie 4">
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="tagline">To turn the spirit of “Digital Cash”  into a friendly, AI-powered agent and memecoin  — fun, fast, and participatory.</p>
+    <small>Create memes, tweet your Dashie love, or drop your cutest artwork — and earn some $SOL from our community fees!</small>
+  </footer>
+</body>
+</html>
